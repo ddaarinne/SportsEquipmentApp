@@ -1,0 +1,14 @@
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\obj\Debug\net9.0\SportsEquipmentApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\obj\Debug\net9.0\SportsEquipmentApp.AssemblyInfoInputs.cache
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\obj\Debug\net9.0\SportsEquipmentApp.AssemblyInfo.cs
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\obj\Debug\net9.0\SportsEquipmentApp.csproj.CoreCompileInputs.cache
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\obj\Debug\net9.0\SportsEquipmentApp.genruntimeconfig.cache
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\bin\Debug\net9.0\SportsEquipmentListApp.exe
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\bin\Debug\net9.0\SportsEquipmentListApp.deps.json
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\bin\Debug\net9.0\SportsEquipmentListApp.runtimeconfig.json
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\bin\Debug\net9.0\SportsEquipmentListApp.dll
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\bin\Debug\net9.0\SportsEquipmentListApp.pdb
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\obj\Debug\net9.0\SportsEquipmentListApp.dll
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\obj\Debug\net9.0\refint\SportsEquipmentListApp.dll
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\obj\Debug\net9.0\SportsEquipmentListApp.pdb
+C:\Users\Asus\.gemini\antigravity\scratch\SportsEquipmentApp\obj\Debug\net9.0\ref\SportsEquipmentListApp.dll

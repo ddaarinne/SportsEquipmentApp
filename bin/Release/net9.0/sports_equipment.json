@@ -1,0 +1,37 @@
+[
+  {
+    "SportType": 3,
+    "Weight": 0.045,
+    "IsProfessional": false
+  },
+  {
+    "SportType": 0,
+    "Weight": 0.28,
+    "IsProfessional": true
+  },
+  {
+    "SportType": 0,
+    "Weight": 0.31,
+    "IsProfessional": false
+  },
+  {
+    "SportType": 0,
+    "Weight": 0.35,
+    "IsProfessional": true
+  },
+  {
+    "SportType": 1,
+    "Weight": 0.43,
+    "IsProfessional": false
+  },
+  {
+    "SportType": 2,
+    "Weight": 0.62,
+    "IsProfessional": true
+  },
+  {
+    "SportType": 0,
+    "Weight": 1.2,
+    "IsProfessional": true
+  }
+]
